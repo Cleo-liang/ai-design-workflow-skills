@@ -15,7 +15,7 @@
 
 | 你的任务 | 用哪个 | 产出 |
 | --- | --- | --- |
-| 做数据大屏、展厅总览、监控主视觉（3D/地图） | 📊 [ai-dashboard-design](ai-dashboard-design/SKILL.md) | 指标口径表 → 信息架构 → 可运行大屏 → 实屏验收 |
+| 做驾驶舱、监控页、数据分析屏、展厅 LED 大屏等数据可视化界面 | 📊 [ai-dashboard-design](ai-dashboard-design/SKILL.md) | 指标口径表 → 信息架构 → 可运行页面 → （物理大屏）实屏验收 |
 | 做管理系统/应用的设计规范、组件库 | 🖥️ [software-ui-design-system](software-ui-design-system/SKILL.md) | 设计变量 token → 组件状态 → 页面模板 → 开发映射 |
 | 手上有设计稿/截图/AI 概念图，要转成真前端 | 🔄 [visual-to-code-handoff](visual-to-code-handoff/SKILL.md) | 资源授权清单 → 组件化代码 → 视觉对照 → 功能验证 |
 
