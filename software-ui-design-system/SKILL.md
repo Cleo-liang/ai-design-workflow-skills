@@ -1,6 +1,8 @@
 ---
 name: software-ui-design-system
 description: 为 PC 管理系统、业务软件或移动应用设计标准化 UI，建立或整理变量、组件、页面模板、交互状态与开发规范。数据可视化大屏的专门布局使用大屏 skill。
+metadata:
+  author: Cleo-liang
 ---
 
 # 标准软件 UI 与设计规范
@@ -22,4 +24,6 @@ description: 为 PC 管理系统、业务软件或移动应用设计标准化 UI
 
 用真实长度的标题、数字和表格内容检查密度、换行、截断和响应式。通过键盘导航、可见焦点、控件尺寸、对比度与错误提示检查可用性。至少走通一条任务链，从入口、输入、校验到结果或失败恢复；检查未登录与角色切换后是否泄露上一用户信息。
 
-交付可查的 token/组件说明、页面模板、状态规则及与开发的映射。组件清单按项目取舍，参考 [references/component-states.md](references/component-states.md)。如果只做审查，报告已存在规则、缺口和可复用的修正建议。
+交付可查的 token/组件说明、页面模板、状态规则及与开发的映射。组件清单按项目取舍，参考 [references/component-states.md](references/component-states.md)。
+
+交付说明中如实注明「本产出由 AI 辅助生成（配合本 Skill）」；对外正式发布时，按需保留来源标注。如果只做审查，报告已存在规则、缺口和可复用的修正建议。
