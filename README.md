@@ -1,7 +1,7 @@
 # AI Design Workflow Skills
 
-> 三个让 AI 设计**落地可验收**的中文技能：数据大屏、软件 UI 设计系统、设计稿转代码。
-> 不绑定生图平台 / 模型 / Figma / 前端框架——产出的是能跑的页面和可维护的规范，不是一沓好看的假图。
+> **这是什么**：三个 AI 设计工作流技能——每个都是"一套流程 + 一份检查清单"。
+> 解决的问题：AI 生成的界面常常**看起来不错，但落不了地**——概念图无法验收、组件状态漏一半、还原稿是整张截图。这套技能把"好看"变成"能跑、可验收、可维护"。
 
 ![类型](https://img.shields.io/badge/类型-Codex%20%2F%20Claude%20Skill-1677FF?style=flat-square)
 ![语言](https://img.shields.io/badge/语言-中文-E74C3C?style=flat-square)
@@ -9,25 +9,17 @@
 ![平台绑定](https://img.shields.io/badge/平台绑定-无-success?style=flat-square)
 [![Stars](https://img.shields.io/github/stars/Cleo-liang/ai-design-workflow-skills?style=flat-square&color=F0A93B)](https://github.com/Cleo-liang/ai-design-workflow-skills/stargazers)
 
-## 🧭 三个技能
+## 🎯 什么时候用哪个
 
-### 📊 [ai-dashboard-design](ai-dashboard-design/SKILL.md) — 数据可视化大屏
+**不只能做大屏**——三个技能各管设计落地的一段路，按你手上的任务选：
 
-适合：监控大屏、展厅总览、需要空间主视觉（3D/地图）的界面。
-产出：**指标口径表 → 信息架构 → 视觉方案 → 可运行大屏 → 实屏验收**。
-亮点：先回答"这块屏要让观众 3 米外读懂什么"，再谈风格；FUI / HUD / 深蓝 / 写实 3D 都可选，概念图不冒充数字孪生。
+| 你的任务 | 用哪个 | 产出 |
+| --- | --- | --- |
+| 做数据大屏、展厅总览、监控主视觉（3D/地图） | 📊 [ai-dashboard-design](ai-dashboard-design/SKILL.md) | 指标口径表 → 信息架构 → 可运行大屏 → 实屏验收 |
+| 做管理系统/应用的设计规范、组件库 | 🖥️ [software-ui-design-system](software-ui-design-system/SKILL.md) | 设计变量 token → 组件状态 → 页面模板 → 开发映射 |
+| 手上有设计稿/截图/AI 概念图，要转成真前端 | 🔄 [visual-to-code-handoff](visual-to-code-handoff/SKILL.md) | 资源授权清单 → 组件化代码 → 视觉对照 → 功能验证 |
 
-### 🖥️ [software-ui-design-system](software-ui-design-system/SKILL.md) — 软件 UI 设计规范
-
-适合：PC 管理系统、移动应用、跨页面设计规范与组件库。
-产出：**设计变量（token）→ 组件状态 → 页面模板 → 交互与开发规范**。
-亮点：从真实流程建组件状态（含加载/错误/空态/权限），用真实长度的数据检查密度与截断，走通一条完整任务链才算完成。
-
-### 🔄 [visual-to-code-handoff](visual-to-code-handoff/SKILL.md) — 设计稿转代码
-
-适合：把 AI 概念图、截图或 Figma 稿实现为可维护前端。
-产出：**资源与授权清单 → 组件化代码 → 视觉对照 → 功能验证**。
-亮点：拒绝"整张截图铺页面 + 假图表"的伪还原；mock 数据明确标记，不用"一比一"形容未核对的效果。
+三个技能的**共同底线**：产出必须是能运行、可编辑、可验收的东西——拒绝"整张截图铺页面"、假图表、漏状态的组件和"一比一还原"的空话。
 
 ## 🚀 快速上手
 
@@ -40,8 +32,8 @@ git clone https://github.com/Cleo-liang/ai-design-workflow-skills.git <你的技
 
 ```text
 $ai-dashboard-design
-为一个园区微电网监控设计 1920×1080 大屏：深色科技风，左侧指标+右侧资产健康，
-中间 3D 园区可点击下钻，最终交付可运行页面并做实屏验收。
+设计一块能源监控大屏：深色科技风，左侧指标+右侧资产健康，
+中间 3D 园区可点击下钻，1920×1080，最终交付可运行页面并做实屏验收。
 ```
 
 ```text
